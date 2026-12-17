@@ -1,0 +1,9 @@
+{
+  "confidenceThreshold": 72,
+  "exifStrictness": "balanced",
+  "enableLiveWebSearch": true,
+  "enableOcrExtraction": true,
+  "maxEvidenceSources": 6,
+  "autoFlagAiGenerated": true,
+  "modelProfile": "VeriSight-Multimodal-v2.4"
+}
